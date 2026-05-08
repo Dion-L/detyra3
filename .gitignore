@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+checkpoints/*.pt
+outputs/
+data/
+!data/.gitkeep
+git rm -r --cached .
